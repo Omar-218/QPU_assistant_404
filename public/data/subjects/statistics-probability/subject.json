@@ -2,5 +2,13 @@
   "id": "statistics-probability",
   "name": "الإحصاء والاحتمالات",
   "code": "4320004",
-  "hidden": false
+  "hidden": false,
+  "professorVariants": [
+    {
+      "professorId": "mhmwd-alaamwdy",
+      "professorName": "محمود العامودي",
+      "active": true,
+      "lecturesFile": "lectures-mhmwd-alaamwdy.json"
+    }
+  ]
 }

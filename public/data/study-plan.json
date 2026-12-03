@@ -131,6 +131,12 @@
       "name": "علم الاقتصاد",
       "code": "2000022",
       "hidden": false
+    },
+    {
+      "id": "statistics-probability",
+      "name": "الإحصاء والاحتمالات",
+      "code": "4320004",
+      "hidden": false
     }
   ]
 }
