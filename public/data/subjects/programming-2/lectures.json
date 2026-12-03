@@ -22,6 +22,18 @@
           "file": "programming_ii_dr_sarhan_lecture5.pdf",
           "hidden": false,
           "requestOrigin": "student-upload"
+        },
+        {
+          "type": "pdf",
+          "title": "Programming II Dr. Sarhan Lecture6",
+          "file": "Programming II Dr. Sarhan Lecture6.pdf",
+          "hidden": false
+        },
+        {
+          "type": "pdf",
+          "title": "Programming II Dr. Sarhan Lecture7",
+          "file": "Programming II Dr. Sarhan Lecture7.pdf",
+          "hidden": false
         }
       ]
     },
@@ -33,6 +45,24 @@
           "type": "pdf",
           "title": "Programming II Description by Dr. Sarhan _ توصيف المقرر",
           "file": "Programming II Description by Dr. Sarhan _ توصيف المقرر.pdf",
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "section": "exam",
+      "hidden": false,
+      "items": [
+        {
+          "type": "pdf",
+          "title": "Quiz1_T12026_2027_without solution",
+          "file": "Quiz1_T12026_2027_without solution.pdf",
+          "hidden": false
+        },
+        {
+          "type": "pdf",
+          "title": "Quiz1_T12026_2027_with solution",
+          "file": "Quiz1_T12026_2027_with solution.pdf",
           "hidden": false
         }
       ]
