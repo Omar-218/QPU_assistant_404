@@ -15,6 +15,30 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "section": "extra",
+      "hidden": false,
+      "items": [
+        {
+          "type": "pdf",
+          "title": "محاضرة خامسةدارات القص",
+          "file": "محاضرة خامسةدارات القص.pdf",
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "section": "exam",
+      "hidden": false,
+      "items": [
+        {
+          "type": "pdf",
+          "title": "حل_اسئلة_الوحدة_الاولى_والثانية_والثالثة_الكترونيات_1",
+          "file": "حل_اسئلة_الوحدة_الاولى_والثانية_والثالثة_الكترونيات_1.pdf",
+          "hidden": false
+        }
+      ]
     }
   ]
 }
