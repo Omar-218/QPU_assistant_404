@@ -7,14 +7,6 @@
     "theory": "د. شحادة المرعي",
     "lab": "د. زهير البيك"
   },
-  "professorVariants": [
-    {
-      "professorId": "prof-shehade-almaari",
-      "professorName": "د. شحادة المرعي",
-      "active": true,
-      "lecturesFile": "lectures-prof-shehade-almaari.json"
-    }
-  ],
   "scheduleDays": {
     "theory": [
       {
@@ -92,5 +84,13 @@
         "location": "معلوماتية + اتصالات ش 8 · مخبر دارات هندسة"
       }
     ]
-  }
+  },
+  "professorVariants": [
+    {
+      "professorId": "prof-shehade-almaari",
+      "professorName": "د. شحادة المرعي",
+      "active": true,
+      "lecturesFile": "lectures-prof-shehade-almaari.json"
+    }
+  ]
 }
